@@ -1,0 +1,156 @@
+{
+  "Version": 1,
+  "WorkspaceRootPath": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\",
+  "Documents": [
+    {
+      "AbsoluteMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|d:\\backend\\assingments\\oopexam\\oopexam\\exam\\startexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|solutionrelative:exam\\startexam.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|d:\\backend\\assingments\\oopexam\\oopexam\\exam\\examtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|solutionrelative:exam\\examtype.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|d:\\backend\\assingments\\oopexam\\oopexam\\exam\\answers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|solutionrelative:exam\\answers.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|d:\\backend\\assingments\\oopexam\\oopexam\\exam\\examdescribe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|solutionrelative:exam\\examdescribe.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|d:\\backend\\assingments\\oopexam\\oopexam\\exam\\qustion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|solutionrelative:exam\\qustion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|d:\\backend\\assingments\\oopexam\\oopexam\\exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|solutionrelative:exam\\program.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|d:\\backend\\assingments\\oopexam\\oopexam\\exam\\mcq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|solutionrelative:exam\\mcq.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    },
+    {
+      "AbsoluteMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|d:\\backend\\assingments\\oopexam\\oopexam\\exam\\trueorfalsequstion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}",
+      "RelativeMoniker": "D:0:0:{C98ACB01-7421-4EA0-83A0-24889C484486}|EXAM\\EXAM.csproj|solutionrelative:exam\\trueorfalsequstion.cs||{A6C744A8-0E4A-4FC6-886A-064283054674}"
+    }
+  ],
+  "DocumentGroupContainers": [
+    {
+      "Orientation": 0,
+      "VerticalTabListWidth": 256,
+      "DocumentGroups": [
+        {
+          "DockedWidth": 200,
+          "SelectedChildIndex": 0,
+          "Children": [
+            {
+              "$type": "Document",
+              "DocumentIndex": 0,
+              "Title": "StartExam.cs",
+              "DocumentMoniker": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\StartExam.cs",
+              "RelativeDocumentMoniker": "EXAM\\StartExam.cs",
+              "ToolTip": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\StartExam.cs",
+              "RelativeToolTip": "EXAM\\StartExam.cs",
+              "ViewState": "AgIAAEgAAAAAAAAAAAAAwH8AAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-22T02:24:24.711Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 2,
+              "Title": "Answers.cs",
+              "DocumentMoniker": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\Answers.cs",
+              "RelativeDocumentMoniker": "EXAM\\Answers.cs",
+              "ToolTip": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\Answers.cs",
+              "RelativeToolTip": "EXAM\\Answers.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAABEAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:08:33.679Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 6,
+              "Title": "MCQ.cs",
+              "DocumentMoniker": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\MCQ.cs",
+              "RelativeDocumentMoniker": "EXAM\\MCQ.cs",
+              "ToolTip": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\MCQ.cs",
+              "RelativeToolTip": "EXAM\\MCQ.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAYAAAAoAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T02:17:06.32Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 7,
+              "Title": "trueorfalseQustion.cs",
+              "DocumentMoniker": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\trueorfalseQustion.cs",
+              "RelativeDocumentMoniker": "EXAM\\trueorfalseQustion.cs",
+              "ToolTip": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\trueorfalseQustion.cs",
+              "RelativeToolTip": "EXAM\\trueorfalseQustion.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAUAAAAFAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T02:14:55.721Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 3,
+              "Title": "ExamDescribe.cs",
+              "DocumentMoniker": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\ExamDescribe.cs",
+              "RelativeDocumentMoniker": "EXAM\\ExamDescribe.cs",
+              "ToolTip": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\ExamDescribe.cs",
+              "RelativeToolTip": "EXAM\\ExamDescribe.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAEAAAAA4AAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T01:59:50.572Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 5,
+              "Title": "Program.cs",
+              "DocumentMoniker": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\Program.cs",
+              "RelativeDocumentMoniker": "EXAM\\Program.cs",
+              "ToolTip": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\Program.cs",
+              "RelativeToolTip": "EXAM\\Program.cs",
+              "ViewState": "AgIAAAAAAAAAAAAAAAAAAAcAAAAjAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T01:17:30.561Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 1,
+              "Title": "examType.cs",
+              "DocumentMoniker": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\examType.cs",
+              "RelativeDocumentMoniker": "EXAM\\examType.cs",
+              "ToolTip": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\examType.cs",
+              "RelativeToolTip": "EXAM\\examType.cs",
+              "ViewState": "AgIAAB4AAAAAAAAAAAAUwDMAAAARAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T01:51:13.207Z",
+              "EditorCaption": ""
+            },
+            {
+              "$type": "Document",
+              "DocumentIndex": 4,
+              "Title": "Qustion.cs",
+              "DocumentMoniker": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\Qustion.cs",
+              "RelativeDocumentMoniker": "EXAM\\Qustion.cs",
+              "ToolTip": "D:\\backend\\assingments\\OOPEXAM\\OOPEXAM\\EXAM\\Qustion.cs",
+              "RelativeToolTip": "EXAM\\Qustion.cs",
+              "ViewState": "AgIAAAoAAAAAAAAAAAAzwCYAAAAAAAAAAAAAAA==",
+              "Icon": "ae27a6b0-e345-4288-96df-5eaf394ee369.000738|",
+              "WhenOpened": "2025-08-21T21:02:36.673Z",
+              "EditorCaption": ""
+            }
+          ]
+        }
+      ]
+    }
+  ]
+}

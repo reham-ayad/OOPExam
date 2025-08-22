@@ -1,0 +1,14 @@
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\bin\Debug\net8.0\EXAM.exe
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\bin\Debug\net8.0\EXAM.deps.json
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\bin\Debug\net8.0\EXAM.runtimeconfig.json
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\bin\Debug\net8.0\EXAM.dll
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\bin\Debug\net8.0\EXAM.pdb
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\obj\Debug\net8.0\EXAM.GeneratedMSBuildEditorConfig.editorconfig
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\obj\Debug\net8.0\EXAM.AssemblyInfoInputs.cache
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\obj\Debug\net8.0\EXAM.AssemblyInfo.cs
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\obj\Debug\net8.0\EXAM.csproj.CoreCompileInputs.cache
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\obj\Debug\net8.0\EXAM.dll
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\obj\Debug\net8.0\refint\EXAM.dll
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\obj\Debug\net8.0\EXAM.pdb
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\obj\Debug\net8.0\EXAM.genruntimeconfig.cache
+D:\backend\assingments\OOPEXAM\OOPEXAM\EXAM\obj\Debug\net8.0\ref\EXAM.dll
